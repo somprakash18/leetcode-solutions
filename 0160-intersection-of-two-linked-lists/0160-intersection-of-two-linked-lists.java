@@ -1,32 +1,25 @@
-/**
- * Definition for singly-linked list.
- * public class ListNode {
- *     int val;
- *     ListNode next;
- *     ListNode(int x) {
- *         val = x;
- *         next = null;
- *     }
- * }
- */
 public class Solution {
-    public ListNode getIntersectionNode(ListNode headA, ListNode headB) {
-        ListNode p1=headA;
-        ListNode p2=headB;
-        while(p1!=p2){
-            if(p1==null){
-                p1=headB;
+    public ListNode getIntersectionNode(ListNode headA,
+                                        ListNode headB) {
+
+        ListNode a = headA;
+        ListNode b = headB;
+
+        while (a != b) {
+
+            if (a == null) {
+                a = headB;
+            } else {
+                a = a.next;
             }
-                else{
-                    p1=p1.next;
-                
-            } if(p2==null){
-                p2=headA;
-            }else{
-                p2=p2.next;
+
+            if (b == null) {
+                b = headA;
+            } else {
+                b = b.next;
             }
-            
         }
-        return p1;
+
+        return a;
     }
 }
