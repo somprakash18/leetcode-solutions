@@ -1,54 +1,44 @@
-
+/**
+ * Definition for singly-linked list.
+ * public class ListNode {
+ *     int val;
+ *     ListNode next;
+ *     ListNode() {}
+ *     ListNode(int val) { this.val = val; }
+ *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
+ * }
+ */
 class Solution {
     public ListNode reverseKGroup(ListNode head, int k) {
-
-        if (head == null || k == 1) {
+        if(head==null ||k==1){
             return head;
         }
-
-        ListNode dummy = new ListNode(0);
-        dummy.next = head;
-
-        ListNode groupPrev = dummy;
-
-        while (true) {
-
-            // Find the kth node
-            ListNode kth = groupPrev;
-
-            for (int i = 0; i < k && kth != null; i++) {
-                kth = kth.next;
+        ListNode dummy=new ListNode(0);
+        dummy.next=head;
+        ListNode groupPrev=dummy;
+        while(true){
+            ListNode kthNode=groupPrev;
+            for(int i=0;i<k &&kthNode!=null;i++){
+                kthNode=kthNode.next;
             }
-
-            // Less than k nodes remain
-            if (kth == null) {
+            if(kthNode==null){
                 break;
             }
-
-            ListNode groupNext = kth.next;
-
-            // Reverse the current group
-            ListNode prev = groupNext;
-            ListNode curr = groupPrev.next;
-
-            while (curr != groupNext) {
-
-                ListNode nextNode = curr.next;
-
-                curr.next = prev;
-
-                prev = curr;
-                curr = nextNode;
+            ListNode groupNext= kthNode.next;
+            ListNode prev=groupNext;
+            ListNode curr=groupPrev.next;
+            while(curr!=groupNext){
+                ListNode next=curr.next;
+                curr.next=prev;
+                prev=curr;
+                curr=next;
             }
+              ListNode temp = groupPrev.next;
 
-            // Connect the reversed group
-            ListNode temp = groupPrev.next;
-
-            groupPrev.next = kth;
-
-            groupPrev = temp;
+            groupPrev.next = kthNode;
+             groupPrev = temp;
         }
-
         return dummy.next;
+         
     }
 }
