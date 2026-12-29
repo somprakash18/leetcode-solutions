@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/somprakash18/leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/somprakash18/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/somprakash18/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
+| [0135-candy](https://github.com/somprakash18/leetcode-solutions/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/somprakash18/leetcode-solutions/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/somprakash18/leetcode-solutions/tree/master/0137-single-number-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/somprakash18/leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -500,6 +501,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/somprakash18/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0044-wildcard-matching](https://github.com/somprakash18/leetcode-solutions/tree/master/0044-wildcard-matching) |
 | [0055-jump-game](https://github.com/somprakash18/leetcode-solutions/tree/master/0055-jump-game) |
+| [0135-candy](https://github.com/somprakash18/leetcode-solutions/tree/master/0135-candy) |
 | [0410-split-array-largest-sum](https://github.com/somprakash18/leetcode-solutions/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/somprakash18/leetcode-solutions/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/somprakash18/leetcode-solutions/tree/master/0455-assign-cookies) |
